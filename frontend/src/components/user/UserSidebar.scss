@@ -1,0 +1,63 @@
+.userSidebar {
+    width: 220px;
+    min-height: 100vh;
+    background: #1e293b;
+    padding: 20px;
+    color: white;
+
+    .userLogo {
+        margin-bottom: 30px;
+        text-align: center;
+
+        h2 {
+            color: #22c55e;
+            font-size: 22px;
+            letter-spacing: 1px;
+        }
+    }
+
+    .userMenu {
+        list-style: none;
+        padding: 0;
+
+        li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 10px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+
+            a {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                text-decoration: none;
+                color: #e2e8f0;
+                width: 100%;
+            }
+
+            &:hover {
+                background: #334155;
+            }
+
+            &.logout {
+                margin-top: 40px;
+                color: #f87171;
+
+                &:hover {
+                    background: #7f1d1d;
+                }
+            }
+
+            .active {
+                background: #22c55e;
+                padding: 10px;
+                border-radius: 8px;
+                color: #052e16;
+            }
+        }
+    }
+}

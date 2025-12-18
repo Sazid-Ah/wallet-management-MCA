@@ -1,0 +1,122 @@
+.dashboardContainer {
+    padding: 2rem;
+    background-color: #f9fafb;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Title */
+.dashboardTitle {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 2rem;
+}
+
+/* Summary Cards */
+.dashboardCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.dashboardCard {
+    display: flex;
+    align-items: center;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.dashboardCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.iconWrapper {
+    padding: 1rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem;
+    font-size: 1.5rem;
+}
+
+.cardContent .cardLabel {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.cardContent .cardValue {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #111827;
+    margin-top: 0.25rem;
+}
+
+/* Card Colors */
+.dashboardCard.blue .iconWrapper {
+    background-color: #dbeafe;
+    color: #3b82f6;
+}
+
+.dashboardCard.green .iconWrapper {
+    background-color: #d1fae5;
+    color: #10b981;
+}
+
+.dashboardCard.yellow .iconWrapper {
+    background-color: #fef3c7;
+    color: #f59e0b;
+}
+
+.dashboardCard.purple .iconWrapper {
+    background-color: #ede9fe;
+    color: #8b5cf6;
+}
+
+/* Charts Section */
+.chartsSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.chartCard {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.chartTitle {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #374151;
+}
+
+.chartPlaceholder {
+    height: 250px;
+    background-color: #f3f4f6;
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .chartsSection {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,155 @@
+.sidebar {
+  width: 260px;
+  min-width: 260px;
+  height: 100vh;
+  background: #0f172a; // dark blue/black
+  position: fixed;
+  top: 0;
+  left: 0;
+  color: #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  border-right: 1px solid #1e293b;
+
+  &.collapsed {
+    width: 80px;
+    min-width: 80px;
+
+    .logo,
+    .title,
+    span,
+    .wallet div {
+      display: none;
+    }
+
+    ul li {
+      justify-content: center;
+    }
+
+    .wallet {
+      justify-content: center;
+      padding: 10px 0;
+    }
+  }
+
+  .top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 70px;
+    border-bottom: 1px solid #1e293b;
+
+    .logo {
+      font-size: 22px;
+      font-weight: 700;
+      color: #22f2aa;
+      letter-spacing: 1px;
+    }
+  }
+
+  /* ---------------- WALLET ---------------- */
+  .wallet {
+    margin: 15px;
+    padding: 12px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #22f2aa, #14b8a6);
+    color: #022c22;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    p {
+      font-size: 12px;
+      margin: 0;
+      opacity: 0.9;
+    }
+
+    h4 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .wallet-icon {
+      font-size: 30px;
+    }
+  }
+
+  /* ---------------- MENU ---------------- */
+  .center {
+    flex: 1;
+    overflow-y: auto;
+
+    ul {
+      list-style: none;
+      padding: 10px;
+      margin: 0;
+
+      .title {
+        font-size: 11px;
+        color: #64748b;
+        margin: 15px 0 8px 12px;
+        text-transform: uppercase;
+      }
+
+      li {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 10px 14px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.2s ease;
+        margin-bottom: 5px;
+
+        &:hover {
+          background: #1e293b;
+        }
+
+        &.active {
+          background: #1e293b;
+          color: #22f2aa;
+        }
+
+        .icon {
+          font-size: 22px;
+        }
+
+        span {
+          font-size: 14px;
+          font-weight: 500;
+        }
+
+        &.logout {
+          margin-top: 20px;
+          color: #f87171;
+
+          &:hover {
+            background: rgba(248, 113, 113, 0.15);
+          }
+        }
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+        display: flex;
+
+        li {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  /* Scrollbar */
+  .center::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  .center::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+  }
+}

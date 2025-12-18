@@ -1,0 +1,2 @@
+2025-12-14 22:55:10 [ERROR]: User validation failed: identificationType: `pan` is not a valid enum value for path `identificationType`. - POST /api/users/register
+2025-12-14 22:55:52 [ERROR]: User validation failed: identificationType: `aadhaar` is not a valid enum value for path `identificationType`. - POST /api/users/register

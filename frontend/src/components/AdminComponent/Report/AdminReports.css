@@ -1,0 +1,110 @@
+.reportsContainer {
+    padding: 2rem;
+    background-color: #f9fafb;
+    min-height: 100vh;
+}
+
+.reportsTitle {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 2rem;
+}
+
+.reportsCards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.reportsCard {
+    display: flex;
+    align-items: center;
+    padding: 1.5rem;
+    background-color: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+.reportsCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.iconWrapper {
+    padding: 1rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem;
+}
+
+.cardContent .cardLabel {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.cardContent .cardValue {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #111827;
+    margin-top: 0.25rem;
+}
+
+/* Card Colors */
+.reportsCard.blue .iconWrapper {
+    background-color: #dbeafe;
+    color: #3b82f6;
+}
+
+.reportsCard.green .iconWrapper {
+    background-color: #d1fae5;
+    color: #10b981;
+}
+
+.reportsCard.red .iconWrapper {
+    background-color: #fee2e2;
+    color: #ef4444;
+}
+
+.reportsCard.purple .iconWrapper {
+    background-color: #ede9fe;
+    color: #8b5cf6;
+}
+
+/* Table Section */
+.reportsTableContainer {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.tableTitle {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 1rem;
+}
+
+.transactionsTable .MuiTableCell-root {
+    padding: 0.75rem 1rem;
+}
+
+.tableRow:hover {
+    background-color: #f3f4f6;
+}
+
+.statusSuccess {
+    color: #10b981;
+    font-weight: 600;
+}
+
+.statusFailed {
+    color: #ef4444;
+    font-weight: 600;
+}

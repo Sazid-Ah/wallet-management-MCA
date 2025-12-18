@@ -1,0 +1,44 @@
+.userNavbar {
+    height: 65px;
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+
+    .userNavbarWrapper {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .userTitle {
+            font-size: 18px;
+            color: #0f172a;
+
+            span {
+                color: #22c55e;
+            }
+        }
+
+        .userItems {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            .icon {
+                font-size: 24px;
+                cursor: pointer;
+                color: #334155;
+            }
+
+            .userAvatar {
+                width: 38px;
+                height: 38px;
+                object-fit: cover;
+                border-radius: 50%;
+                border: 2px solid #22c55e;
+            }
+        }
+    }
+}

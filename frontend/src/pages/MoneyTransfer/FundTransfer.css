@@ -1,0 +1,143 @@
+.fundTransferContainer {
+    flex: 6;
+    padding-left: 16%;
+    padding-top: 20px;
+    background: #f9fafb;
+    min-height: 100vh;
+}
+
+/* Header */
+.fundTransferHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.fundTransferHeader h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #111827;
+}
+
+/* Add Beneficiary Button */
+.addBeneficiaryBtn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.addBeneficiaryBtn:hover {
+    background: #4338ca;
+}
+
+/* Table */
+.beneficiaryTable {
+    background: white;
+    margin: 0 20px;
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #f3f4f6;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 14px;
+    font-size: 14px;
+}
+
+tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.sendBtn {
+    background: #10b981;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.sendBtn:hover {
+    background: #059669;
+}
+
+
+/* ACTIONS */
+.actionsCol {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.updateBtn,
+.sendBtn {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* Update Button */
+.updateBtn {
+    background: #fff;
+    color: #1976d2;
+    border: 1px solid #1976d2;
+}
+
+.updateBtn:hover {
+    background: #1976d2;
+    color: #fff;
+}
+
+/* Send Button */
+.sendBtn {
+    background: #2e7d32;
+    color: #fff;
+}
+
+.sendBtn:hover {
+    background: #1e5b21;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .fundTransferHeader {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .actionsCol {
+        flex-direction: column;
+    }
+
+    .fundTransferContainer {
+        padding: 15px;
+    }
+}

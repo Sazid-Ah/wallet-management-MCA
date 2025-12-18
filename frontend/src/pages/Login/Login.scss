@@ -1,0 +1,198 @@
+// @import '../../Helper/helper.scss';
+
+// .login {
+//   height: 100vh;
+//   font-weight: 500;
+//   flex-direction: column;
+//   @include flexPreset();
+//   a {
+//     text-decoration: underline;
+//     color: $primaryColor;
+//   }
+//   .login__container {
+//     min-width: 600px;
+//   }
+//   .login__header {
+//     margin-bottom: 30px;
+//     h1 {
+//       margin-bottom: 0.625rem;
+//       text-transform: capitalize;
+//     }
+//     p {
+//       color: #888888;
+//     }
+//   }
+//   .form__control {
+//     width: 100%;
+//     input,
+//     select {
+//       margin-bottom: 1.25rem;
+//       @include formInputStyle(100%);
+//     }
+//   }
+//   .btn {
+//     width: 100%;
+//     padding: 15px 0;
+//     border-radius: 0.313rem;
+//     border: none;
+//     outline: none;
+//     background-color: $primaryColor;
+//     color: #ffffff;
+//     text-transform: capitalize;
+//     letter-spacing: 1px;
+//     cursor: pointer;
+//     transition: all 0.1s ease-in-out;
+//     margin-bottom: 0.625rem;
+//     &:hover {
+//       background-color: $primaryHover;
+//     }
+//   }
+//   .small__text {
+//     text-align: center;
+//     color: #888888;
+//     font-size: 14px;
+//     .registerLink {
+//       text-decoration: none;
+//       color: $primaryColor;
+//     }
+//   }
+// }
+
+.login {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2563eb, #22c55e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login__glass {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 3rem 2.5rem;
+  border-radius: 18px;
+  width: 100%;
+  max-width: 420px;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.3);
+  color: white;
+
+  h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+
+  p {
+    text-align: center;
+    opacity: 0.9;
+    margin-bottom: 2rem;
+  }
+}
+
+.form__control {
+  margin-bottom: 1.2rem;
+  position: relative;
+
+  input {
+    width: 100%;
+    padding: 14px 14px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+  }
+}
+
+.password__box {
+  display: flex;
+  align-items: center;
+
+  span {
+    position: absolute;
+    right: 12px;
+    cursor: pointer;
+    color: #333;
+  }
+}
+
+.login__options {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 13px;
+  margin-bottom: 1rem;
+
+  a {
+    color: #fff;
+    text-decoration: underline;
+  }
+}
+
+.btn__login {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-size: 16px;
+  background: #fff;
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    background: #e2e8f0;
+  }
+}
+
+.small__text {
+  margin-top: 1.5rem;
+  font-size: 14px;
+  text-align: center;
+
+  a {
+    color: #fff;
+    font-weight: 600;
+    margin-left: 5px;
+  }
+}
+
+
+/* ---------- NEW FOR USER & ADMIN LOGIN ---------- */
+
+.login__btns {
+  display: flex;
+  gap: 14px;
+  margin-top: 1rem;
+}
+
+/* overwrite width for 2 buttons */
+.login__btns .btn__login {
+  width: 100%;
+}
+
+/* USER LOGIN BUTTON */
+.btn__login.user {
+  background: #ffffff;
+  color: #2563eb;
+}
+
+.btn__login.user:hover {
+  background: #e0e7ff;
+}
+
+/* ADMIN LOGIN BUTTON */
+.btn__login.admin {
+  background: #111827;
+  color: #ffffff;
+}
+
+.btn__login.admin:hover {
+  background: #000000;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login__btns {
+    flex-direction: column;
+  }
+}

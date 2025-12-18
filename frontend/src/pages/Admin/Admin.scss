@@ -1,0 +1,37 @@
+@import '../../Helper/helper.scss';
+
+.list {
+  display: flex;
+  width: 100%;
+
+  .listContainer {
+    flex: 1; // reduce from 6 to 1 to use more width
+    margin-left: 250px; // adjust according to sidebar width
+
+    .usersList {
+      padding: 1.25rem;
+
+      h1 {
+        @include headingOne();
+      }
+
+      .usersListContainer {
+        @include Shadow();
+
+        .tableHead {
+          @include tableHead();
+        }
+
+        button {
+          @include requestStatus($verifiedBg, $white);
+          cursor: pointer;
+        }
+
+        .verifyBtn {
+          @include requestStatus($primaryColor, $white);
+          cursor: pointer;
+        }
+      }
+    }
+  }
+}

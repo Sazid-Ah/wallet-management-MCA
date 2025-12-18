@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Sazid Ahmad",
+    "email": "sazid.ahmad@example.com",
+    "phone": "+91 98765 43210",
+    "identificationType": "national ID",
+    "identificationNumber": "SAZ123456",
+    "balance": 5000,
+    "address": "Andhra Pradesh, India",
+    "isVerified": true,
+    "isAdmin": false
+  },
+  {
+    "name": "Sazid Ahmad",
+    "email": "admin.sazid@example.com",
+    "phone": "+91 98765 43211",
+    "identificationType": "passport",
+    "identificationNumber": "ADM987654",
+    "balance": 10000,
+    "address": "Andhra Pradesh, India",
+    "isVerified": true,
+    "isAdmin": true
+  }
+]
